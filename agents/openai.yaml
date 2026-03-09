@@ -1,0 +1,4 @@
+version: 1
+display_name: Skill Web Search
+short_description: Search skills from skillsmp.com and skills.sh
+default_prompt: Find relevant skills from skillsmp.com and skills.sh for the user query, then return concise source-linked recommendations.
