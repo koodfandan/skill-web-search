@@ -60,9 +60,19 @@ Trigger when user text includes skill-seeking intent, for example:
 - Output results directly.
 - Do not include execution narration such as "I will run..." or "I already executed...".
 - Do not show command strings unless the user explicitly asks for them.
-- Return in the user's language:
-  - Chinese request -> Chinese response
-  - English request -> English response
+- Return in the user's language.
+
+## Language Lock Rule (Mandatory)
+
+- Detect response language from the user's latest recommendation request.
+- Chinese request -> respond fully in Chinese.
+- English request -> respond fully in English.
+- Do not mix Chinese and English in narrative text within one recommendation response.
+- Keep raw identifiers unchanged unless explicitly requested to translate:
+  - skill `title`
+  - `source` values (`skills.sh`, `skillsmp`)
+  - `url`
+  - metric token values such as `not available`, `official`, `missing`
 
 ## Output Format
 
